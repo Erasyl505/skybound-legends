@@ -1,0 +1,12 @@
+# Godot: кэш импорта и служебные файлы редактора
+.godot/
+*.tmp
+*.translation
+# сборки
+build/
+*.pck
+*.zip
+# Blender: резервные копии
+*.blend1
+# Python
+__pycache__/

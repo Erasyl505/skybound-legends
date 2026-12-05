@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/nature/N_NPC_Woodcutter.glb" id="1_yd0xs"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1wcil"]
+radius = 0.32
+height = 1.84
+
+[node name="N_NPC_Woodcutter" type="CharacterBody3D" unique_id=687026781]
+collision_layer = 256
+metadata/character_id = "N_NPC_Woodcutter"
+metadata/island = "nature"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=35170590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+shape = SubResource("CapsuleShape3D_1wcil")
+
+[node name="Model" type="Node3D" parent="." unique_id=156444721 instance=ExtResource("1_yd0xs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

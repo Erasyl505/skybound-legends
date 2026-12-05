@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/village/Textures/T_UnevenBrick_BaseColor.png" id="1_5cmb6"]
+[ext_resource type="Texture2D" path="res://assets/village/Textures/Normals Godot-Unity/T_UnevenBrick_Normal.png" id="2_vkc0t"]
+[ext_resource type="Texture2D" path="res://assets/village/Textures/T_UnevenBrick_Roughness.png" id="3_kr2m0"]
+
+[resource]
+resource_name = "Stone_Foundation"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.6, 0.58, 0.55, 1)
+albedo_texture = ExtResource("1_5cmb6")
+roughness_texture = ExtResource("3_kr2m0")
+normal_enabled = true
+normal_texture = ExtResource("2_vkc0t")
+texture_filter = 5

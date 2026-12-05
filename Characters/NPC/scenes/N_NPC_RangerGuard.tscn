@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/nature/N_NPC_RangerGuard.glb" id="1_1ynkk"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rx6al"]
+radius = 0.32
+height = 1.82
+
+[node name="N_NPC_RangerGuard" type="CharacterBody3D" unique_id=935073945]
+collision_layer = 256
+metadata/character_id = "N_NPC_RangerGuard"
+metadata/island = "nature"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=2054701524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.91, 0)
+shape = SubResource("CapsuleShape3D_rx6al")
+
+[node name="Model" type="Node3D" parent="." unique_id=831502704 instance=ExtResource("1_1ynkk")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

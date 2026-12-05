@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Buildings/PirateAuctionHouse/textures/grain.res" id="1_v50qy"]
+[ext_resource type="Texture2D" path="res://Buildings/PirateAuctionHouse/textures/grain_n.res" id="2_ux58m"]
+
+[resource]
+resource_name = "wood_red"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.72, 0.3, 0.22, 1)
+albedo_texture = ExtResource("1_v50qy")
+roughness = 0.75
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_ux58m")

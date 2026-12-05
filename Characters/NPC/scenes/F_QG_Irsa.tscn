@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/fire/F_QG_Irsa.glb" id="1_5xs4b"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_urn02"]
+radius = 0.3
+height = 1.776
+
+[node name="F_QG_Irsa" type="CharacterBody3D" unique_id=282804137]
+collision_layer = 256
+metadata/character_id = "F_QG_Irsa"
+metadata/island = "fire"
+metadata/quest_giver = true
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=1708349548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.888, 0)
+shape = SubResource("CapsuleShape3D_urn02")
+
+[node name="Model" type="Node3D" parent="." unique_id=566488685 instance=ExtResource("1_5xs4b")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

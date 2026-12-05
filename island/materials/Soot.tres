@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://island/textures/soot.png" id="1_r5iua"]
+
+[resource]
+resource_name = "Soot"
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.9)
+albedo_texture = ExtResource("1_r5iua")

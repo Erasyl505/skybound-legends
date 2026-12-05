@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/winter/W_QG_Hjalmar.glb" id="1_3gb7n"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vfxke"]
+radius = 0.32
+height = 1.85
+
+[node name="W_QG_Hjalmar" type="CharacterBody3D" unique_id=1250089676]
+collision_layer = 256
+metadata/character_id = "W_QG_Hjalmar"
+metadata/island = "winter"
+metadata/quest_giver = true
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=469631474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.925, 0)
+shape = SubResource("CapsuleShape3D_vfxke")
+
+[node name="Model" type="Node3D" parent="." unique_id=208277310 instance=ExtResource("1_3gb7n")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

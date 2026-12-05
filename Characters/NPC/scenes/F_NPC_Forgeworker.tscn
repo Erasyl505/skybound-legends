@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/fire/F_NPC_Forgeworker.glb" id="1_s8kvd"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ot6qt"]
+radius = 0.3
+height = 1.8
+
+[node name="F_NPC_Forgeworker" type="CharacterBody3D" unique_id=248243987]
+collision_layer = 256
+metadata/character_id = "F_NPC_Forgeworker"
+metadata/island = "fire"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=1031888044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_ot6qt")
+
+[node name="Model" type="Node3D" parent="." unique_id=2076499306 instance=ExtResource("1_s8kvd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

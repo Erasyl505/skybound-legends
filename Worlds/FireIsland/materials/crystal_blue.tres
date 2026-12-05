@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "crystal_blue"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.32, 0.55, 1, 1)
+roughness = 0.1
+emission_enabled = true
+emission = Color(0.25, 0.5, 1, 1)
+emission_energy_multiplier = 2.2

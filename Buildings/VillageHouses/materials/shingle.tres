@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain.res" id="1_su2q2"]
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain_n.res" id="2_sc0xd"]
+
+[resource]
+resource_name = "shingle"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.66, 0.58, 0.55, 1)
+albedo_texture = ExtResource("1_su2q2")
+roughness = 0.9
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_sc0xd")

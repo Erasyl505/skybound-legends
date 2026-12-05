@@ -1,0 +1,28 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Skybound Legends: The Shattered Kingdom"
+run/main_scene="res://game/First_Island_World.scn"
+config/features=PackedStringArray("4.7")
+config/icon="res://icon.png"
+config/windows_native_icon="res://icon.ico"
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.48, 0.66, 0.78, 1)
+
+[autoload]
+
+RPG="*res://game/rpg/rpg.gd"
+Audio="*res://game/rpg/audio.gd"
+GameState="*res://game/scripts/game_state.gd"
+World="*res://game/rpg/world.gd"

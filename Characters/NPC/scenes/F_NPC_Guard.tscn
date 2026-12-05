@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/fire/F_NPC_Guard.glb" id="1_p60di"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5r6mo"]
+radius = 0.32
+height = 1.85
+
+[node name="F_NPC_Guard" type="CharacterBody3D" unique_id=1974824785]
+collision_layer = 256
+metadata/character_id = "F_NPC_Guard"
+metadata/island = "fire"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=1722882874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.925, 0)
+shape = SubResource("CapsuleShape3D_5r6mo")
+
+[node name="Model" type="Node3D" parent="." unique_id=2018659574 instance=ExtResource("1_p60di")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

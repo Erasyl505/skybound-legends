@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain.res" id="1_3f8j6"]
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain_n.res" id="2_rygsp"]
+
+[resource]
+resource_name = "beam"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5, 0.39, 0.32, 1)
+albedo_texture = ExtResource("1_3f8j6")
+roughness = 0.85
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_rygsp")

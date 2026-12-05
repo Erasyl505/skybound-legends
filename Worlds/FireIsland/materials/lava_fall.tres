@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Worlds/FireIsland/shaders/lava.gdshader" id="1_ktgse"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_i0xk2"]
+frequency = 0.012
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_atsi0"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_i0xk2")
+seamless = true
+
+[resource]
+resource_name = "lava_fall"
+render_priority = 0
+shader = ExtResource("1_ktgse")
+shader_parameter/noise_tex = SubResource("NoiseTexture2D_atsi0")
+shader_parameter/hot_color = Color(1, 0.78, 0.25, 1)
+shader_parameter/mid_color = Color(1, 0.32, 0.04, 1)
+shader_parameter/crust_color = Color(0.07, 0.03, 0.02, 1)
+shader_parameter/flow_speed = 0.35
+shader_parameter/emission_strength = 2.6
+shader_parameter/crust_amount = 0.7
+shader_parameter/uv_scale = Vector2(0.1, 0.05)

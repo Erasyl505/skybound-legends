@@ -1,0 +1,725 @@
+{
+ "default": {
+  "density": 0.55,
+  "gusts": false,
+  "name": "Forest_And_Lowlands",
+  "turbulence": 0.12,
+  "wind": [
+   0.311122062787684,
+   0.0,
+   0.391411627378054
+  ]
+ },
+ "dungeon": [
+  {
+   "max": [
+    45.5,
+    105.2,
+    -365.7
+   ],
+   "min": [
+    34.5,
+    92.2,
+    -412.5
+   ],
+   "name": "Entry_Corridor"
+  },
+  {
+   "max": [
+    58.5,
+    110.2,
+    -411.5
+   ],
+   "min": [
+    21.5,
+    92.2,
+    -446.5
+   ],
+   "name": "Hall_Of_Braziers"
+  },
+  {
+   "max": [
+    44.0,
+    103.2,
+    -445.5
+   ],
+   "min": [
+    36.0,
+    92.2,
+    -523.5
+   ],
+   "name": "Gallery_North"
+  },
+  {
+   "max": [
+    118.5,
+    103.2,
+    -515.5
+   ],
+   "min": [
+    43.0,
+    86.2,
+    -523.5
+   ],
+   "name": "Gallery_East"
+  },
+  {
+   "max": [
+    196.5,
+    110.2,
+    -499.5
+   ],
+   "min": [
+    117.5,
+    57.2,
+    -560.5
+   ],
+   "name": "Ice_Cave"
+  },
+  {
+   "max": [
+    190.5,
+    102.2,
+    -561.1
+   ],
+   "min": [
+    169.5,
+    86.2,
+    -625.5
+   ],
+   "name": "Hall_Of_Reliefs"
+  },
+  {
+   "max": [
+    184.5,
+    98.2,
+    -559.5
+   ],
+   "min": [
+    175.5,
+    86.2,
+    -562.1
+   ],
+   "name": "Connector_Cave_To_Hall"
+  },
+  {
+   "max": [
+    168.9,
+    94.7,
+    -573.5
+   ],
+   "min": [
+    155.0,
+    86.2,
+    -586.5
+   ],
+   "name": "Side_Room_Ossuary"
+  },
+  {
+   "max": [
+    168.9,
+    94.7,
+    -601.5
+   ],
+   "min": [
+    155.0,
+    86.2,
+    -614.5
+   ],
+   "name": "Side_Room_Scriptorium"
+  },
+  {
+   "max": [
+    205.0,
+    94.7,
+    -587.5
+   ],
+   "min": [
+    191.1,
+    86.2,
+    -600.5
+   ],
+   "name": "Side_Room_Reliquary"
+  },
+  {
+   "max": [
+    184.5,
+    97.2,
+    -626.1
+   ],
+   "min": [
+    175.5,
+    86.2,
+    -637.5
+   ],
+   "name": "Arena_Approach"
+  },
+  {
+   "max": [
+    204.5,
+    118.2,
+    -637.5
+   ],
+   "min": [
+    155.5,
+    86.2,
+    -686.5
+   ],
+   "name": "Arena"
+  }
+ ],
+ "indoor": [
+  {
+   "center": [
+    -205.0,
+    33.45,
+    229.0
+   ],
+   "half": [
+    4.9,
+    3.3,
+    6.9
+   ],
+   "kind": "shop",
+   "name": "Tavern_The_Frozen_Flagon",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -256.0,
+    31.95,
+    230.0
+   ],
+   "half": [
+    4.9,
+    1.8,
+    5.9
+   ],
+   "kind": "shop",
+   "name": "Alchemist_Frostbloom_Remedies",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -208.0,
+    31.95,
+    270.0
+   ],
+   "half": [
+    4.9,
+    1.8,
+    4.9
+   ],
+   "kind": "shop",
+   "name": "Provisioner_Hearth_And_Larder",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -253.0,
+    31.95,
+    270.0
+   ],
+   "half": [
+    4.9,
+    1.8,
+    4.9
+   ],
+   "kind": "shop",
+   "name": "Blacksmith_Anvil_Of_Hrim",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -280.0,
+    33.45,
+    241.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Asgerd",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -299.0,
+    31.95,
+    239.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    5.9
+   ],
+   "kind": "building",
+   "name": "Town_Warehouse",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -319.0,
+    31.95,
+    241.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Bjarki",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -340.0,
+    31.95,
+    241.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    2.9
+   ],
+   "kind": "building",
+   "name": "West_Watch_House",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -277.0,
+    31.95,
+    260.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Dagny",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -296.0,
+    33.45,
+    259.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Eirik",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -320.0,
+    31.95,
+    261.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    5.9
+   ],
+   "kind": "building",
+   "name": "Stable_And_Sled_Barn",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -342.0,
+    31.95,
+    259.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    2.9
+   ],
+   "kind": "building",
+   "name": "House_Frida",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -180.0,
+    33.45,
+    241.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Gunnar",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -158.0,
+    31.95,
+    241.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Hallveig",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -134.0,
+    31.95,
+    239.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    5.9
+   ],
+   "kind": "building",
+   "name": "Carpenter_Workshop",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -114.0,
+    31.95,
+    241.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    2.9
+   ],
+   "kind": "building",
+   "name": "House_Ingrid",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    -184.0,
+    31.95,
+    259.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Jorund",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -162.0,
+    33.45,
+    259.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Ketil",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -138.0,
+    31.95,
+    261.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    5.9
+   ],
+   "kind": "building",
+   "name": "Fur_And_Pelt_Store",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -117.0,
+    31.95,
+    259.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    2.9
+   ],
+   "kind": "building",
+   "name": "House_Leif",
+   "yaw": 3.14159265358979
+  },
+  {
+   "center": [
+    -239.0,
+    33.45,
+    188.0
+   ],
+   "half": [
+    5.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "Town_Watch_Longhouse",
+   "yaw": 1.5707963267949
+  },
+  {
+   "center": [
+    -239.0,
+    31.95,
+    160.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Magni",
+   "yaw": 1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    31.95,
+    192.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Njal",
+   "yaw": -1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    33.45,
+    166.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Orm",
+   "yaw": -1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    31.95,
+    142.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "North_Gate_Hall",
+   "yaw": -1.5707963267949
+  },
+  {
+   "center": [
+    -239.0,
+    31.95,
+    298.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Ragna",
+   "yaw": 1.5707963267949
+  },
+  {
+   "center": [
+    -239.0,
+    33.45,
+    324.0
+   ],
+   "half": [
+    2.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Sigrun",
+   "yaw": 1.5707963267949
+  },
+  {
+   "center": [
+    -239.0,
+    31.95,
+    350.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "Healers_Cottage",
+   "yaw": 1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    33.45,
+    302.0
+   ],
+   "half": [
+    3.9,
+    3.3,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Thora",
+   "yaw": -1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    31.95,
+    330.0
+   ],
+   "half": [
+    2.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Ulf",
+   "yaw": -1.5707963267949
+  },
+  {
+   "center": [
+    -221.0,
+    31.95,
+    356.0
+   ],
+   "half": [
+    3.9,
+    1.8,
+    3.9
+   ],
+   "kind": "building",
+   "name": "House_Vigdis",
+   "yaw": -1.5707963267949
+  }
+ ],
+ "rim_wind": {
+  "density": 0.85,
+  "speed": 6.0,
+  "start": -90.0
+ },
+ "zones": [
+  {
+   "center": [
+    -230.0,
+    250.0
+   ],
+   "density": 0.6,
+   "gusts": true,
+   "name": "Frosthollow_Town",
+   "radius": 175.0,
+   "turbulence": 0.25,
+   "wind": [
+    0.746692950690441,
+    0.0,
+    0.939387905707329
+   ]
+  },
+  {
+   "center": [
+    330.0,
+    250.0
+   ],
+   "density": 0.8,
+   "gusts": false,
+   "name": "Mirrorfrost_Lake_Shore",
+   "radius": 300.0,
+   "turbulence": 0.45,
+   "wind": [
+    3.42234269066452,
+    0.0,
+    4.30552790115859
+   ]
+  },
+  {
+   "center": [
+    440.0,
+    -470.0
+   ],
+   "density": 1.0,
+   "gusts": false,
+   "name": "Frost_Pass",
+   "radius": 240.0,
+   "turbulence": 0.7,
+   "wind": [
+    6.84468538132904,
+    0.0,
+    8.61105580231719
+   ]
+  },
+  {
+   "center": [
+    40.0,
+    -330.0
+   ],
+   "density": 0.9,
+   "gusts": false,
+   "name": "Sanctuary_Plaza",
+   "radius": 120.0,
+   "turbulence": 0.6,
+   "wind": [
+    4.66683094181526,
+    0.0,
+    5.87117441067081
+   ]
+  },
+  {
+   "center": [
+    130.0,
+    -650.0
+   ],
+   "density": 1.0,
+   "gusts": false,
+   "name": "Mount_Hrimgard",
+   "radius": 470.0,
+   "turbulence": 0.65,
+   "wind": [
+    5.91131919296599,
+    0.0,
+    7.43682092018302
+   ]
+  }
+ ]
+}

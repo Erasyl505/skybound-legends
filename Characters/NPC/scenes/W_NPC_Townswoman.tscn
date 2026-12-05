@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/winter/W_NPC_Townswoman.glb" id="1_tvqds"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iyu4t"]
+radius = 0.3
+height = 1.746
+
+[node name="W_NPC_Townswoman" type="CharacterBody3D" unique_id=1186070949]
+collision_layer = 256
+metadata/character_id = "W_NPC_Townswoman"
+metadata/island = "winter"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=324011279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.873, 0)
+shape = SubResource("CapsuleShape3D_iyu4t")
+
+[node name="Model" type="Node3D" parent="." unique_id=1091668119 instance=ExtResource("1_tvqds")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

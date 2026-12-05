@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain.res" id="1_p4w2a"]
+[ext_resource type="Texture2D" path="res://Buildings/VillageHouses/textures/grain_n.res" id="2_1rkdc"]
+
+[resource]
+resource_name = "roof_red"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.82, 0.42, 0.3, 1)
+albedo_texture = ExtResource("1_p4w2a")
+roughness = 0.85
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_1rkdc")

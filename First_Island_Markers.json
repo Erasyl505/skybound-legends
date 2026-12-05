@@ -1,0 +1,472 @@
+{
+ "units": "metres, Godot axes (+Y up, -Z = forward at yaw 0)",
+ "walkable": {
+  "walkable_x_min": -1028.0,
+  "walkable_x_max": 1124.0,
+  "walkable_width_x": 2152.0,
+  "walkable_z_min": -1124.0,
+  "walkable_z_max": 1004.0,
+  "walkable_depth_z": 2128.0,
+  "walkable_area_km2": 2.974912,
+  "rim_diameter_min": 2100.0,
+  "rim_diameter_max": 2100.0,
+  "terrain_height_min": 9.095906162288996,
+  "terrain_height_max": 493.5844565665688,
+  "peak": 493.5844565665688
+ },
+ "markers": [
+  {
+   "name": "NPC_Tavern",
+   "group": "Spawn_Markers/NPC",
+   "position": [
+    23.6,
+    24.45,
+    124.95
+   ],
+   "yaw_rad": 3.1416,
+   "properties": {
+    "role": "tavern_keeper",
+    "note": "Behind the bar counter; faces the door"
+   }
+  },
+  {
+   "name": "NPC_Auctioneer",
+   "group": "Spawn_Markers/NPC",
+   "position": [
+    -27.0,
+    25.15,
+    122.25
+   ],
+   "yaw_rad": 3.1416,
+   "properties": {
+    "role": "auctioneer",
+    "note": "On the podium behind the lectern"
+   }
+  },
+  {
+   "name": "NPC_Shopkeeper",
+   "group": "Spawn_Markers/NPC",
+   "position": [
+    19.1,
+    24.45,
+    171.75
+   ],
+   "yaw_rad": 6.2832,
+   "properties": {
+    "role": "shopkeeper",
+    "note": "Behind the counter, 1.4 m clear to the shelves"
+   }
+  },
+  {
+   "name": "Dungeon_Entrance_Link",
+   "group": "Dungeon_Entrance",
+   "position": [
+    40.0,
+    76.02,
+    -392.5
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "target_scene": "res://dungeons/The_Abyssal_Sanctum.tscn",
+    "target_source_blend": "C:/Users/DM/Documents/Codex/2026-12-03/files-pasted-by-the-user-aaa/outputs/The_Abyssal_Sanctum_FINAL.blend",
+    "target_spawn": "DungeonEntry_From_Island",
+    "trigger_radius": 4.0,
+    "note": "Transition point only: loading the dungeon scene must be implemented in Godot"
+   }
+  },
+  {
+   "name": "PlayerSpawn_Dungeon_Return",
+   "group": "Spawn_Markers/Player",
+   "position": [
+    40.0,
+    76.02,
+    -386.0
+   ],
+   "yaw_rad": 3.1416,
+   "properties": {
+    "note": "Where the player appears when leaving the dungeon"
+   }
+  },
+  {
+   "name": "GOLEM_PLACEMENT_CENTER",
+   "group": "Colosseum",
+   "position": [
+    -620.0,
+    50.02,
+    -280.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "note": "Boss placement only. Central combat circle r=15 m kept empty; free belt to r=47 m"
+   }
+  },
+  {
+   "name": "PlayerSpawn_Colosseum_Entry",
+   "group": "Spawn_Markers/Player",
+   "position": [
+    -562.0,
+    50.02,
+    -280.0
+   ],
+   "yaw_rad": 1.5708,
+   "properties": {
+    "note": "Inside the east passage, facing the arena"
+   }
+  },
+  {
+   "name": "PlayerSpawn_Colosseum_Exit",
+   "group": "Spawn_Markers/Player",
+   "position": [
+    -678.0,
+    50.02,
+    -280.0
+   ],
+   "yaw_rad": 1.5708,
+   "properties": {
+    "note": "West passage, exit after the golem fight"
+   }
+  },
+  {
+   "name": "PlayerSpawn",
+   "group": "Spawn_Markers/Player",
+   "position": [
+    0.0,
+    24.05,
+    262.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "note": "Start of the game: inside the South Gate, looking up the main street"
+   }
+  },
+  {
+   "name": "Spawn_Wolves_01",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -470.0,
+    38.64,
+    200.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 4,
+    "spawn_radius": 10.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Wolves_02",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -560.75,
+    52.89,
+    141.3
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 3,
+    "spawn_radius": 10.0,
+    "moved_from": [
+     -560,
+     140
+    ]
+   }
+  },
+  {
+   "name": "Spawn_Wolves_03",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -420.0,
+    32.55,
+    285.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 4,
+    "spawn_radius": 10.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Wolves_04",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -600.0,
+    38.46,
+    40.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 3,
+    "spawn_radius": 10.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Wolves_05",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -385.0,
+    28.18,
+    120.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 3,
+    "spawn_radius": 10.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Wolves_06",
+   "group": "Spawn_Markers/Spawn_Wolves",
+   "position": [
+    -520.0,
+    52.83,
+    262.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "wolf",
+    "zone": "Wolfwood",
+    "recommended_count": 5,
+    "spawn_radius": 10.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Goblins_01",
+   "group": "Spawn_Markers/Spawn_Goblins",
+   "position": [
+    461.0,
+    70.37,
+    -239.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "goblin",
+    "zone": "Goblin_Ruins",
+    "recommended_count": 4,
+    "spawn_radius": 6.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Goblins_02",
+   "group": "Spawn_Markers/Spawn_Goblins",
+   "position": [
+    479.0,
+    71.69,
+    -232.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "goblin",
+    "zone": "Goblin_Ruins",
+    "recommended_count": 3,
+    "spawn_radius": 6.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Goblins_03",
+   "group": "Spawn_Markers/Spawn_Goblins",
+   "position": [
+    467.0,
+    66.58,
+    -225.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "goblin",
+    "zone": "Goblin_Ruins",
+    "recommended_count": 3,
+    "spawn_radius": 6.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Goblins_04",
+   "group": "Spawn_Markers/Spawn_Goblins",
+   "position": [
+    474.0,
+    73.05,
+    -244.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "goblin",
+    "zone": "Goblin_Ruins",
+    "recommended_count": 4,
+    "spawn_radius": 6.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Ogres_01",
+   "group": "Spawn_Markers/Spawn_Ogres",
+   "position": [
+    -300.0,
+    53.39,
+    -560.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "ogre",
+    "zone": "Ogre_Hollow",
+    "recommended_count": 1,
+    "spawn_radius": 12.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Ogres_02",
+   "group": "Spawn_Markers/Spawn_Ogres",
+   "position": [
+    -286.0,
+    53.38,
+    -551.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "ogre",
+    "zone": "Ogre_Hollow",
+    "recommended_count": 1,
+    "spawn_radius": 12.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Ogres_03",
+   "group": "Spawn_Markers/Spawn_Ogres",
+   "position": [
+    -313.0,
+    53.49,
+    -552.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "ogre",
+    "zone": "Ogre_Hollow",
+    "recommended_count": 1,
+    "spawn_radius": 12.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Slimes_01",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    560.0,
+    13.94,
+    520.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 5,
+    "spawn_radius": 8.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Slimes_02",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    630.0,
+    13.73,
+    560.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 4,
+    "spawn_radius": 8.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Slimes_03",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    544.21,
+    13.48,
+    619.48
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 5,
+    "spawn_radius": 8.0,
+    "moved_from": [
+     545,
+     600
+    ]
+   }
+  },
+  {
+   "name": "Spawn_Slimes_04",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    640.0,
+    14.03,
+    625.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 4,
+    "spawn_radius": 8.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Slimes_05",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    610.0,
+    13.61,
+    500.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 3,
+    "spawn_radius": 8.0,
+    "moved_from": null
+   }
+  },
+  {
+   "name": "Spawn_Slimes_06",
+   "group": "Spawn_Markers/Spawn_Slimes",
+   "position": [
+    700.0,
+    15.07,
+    590.0
+   ],
+   "yaw_rad": 0.0,
+   "properties": {
+    "enemy_type": "slime",
+    "zone": "Slime_Marsh",
+    "recommended_count": 4,
+    "spawn_radius": 8.0,
+    "moved_from": null
+   }
+  }
+ ]
+}

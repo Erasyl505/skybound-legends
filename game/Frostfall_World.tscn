@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Winter_Island/Winter_Island.tscn" id="1_island"]
+[ext_resource type="PackedScene" path="res://game/GameHero.tscn" id="2_hero"]
+
+[node name="Frostfall_World" type="Node3D"]
+
+[node name="WinterIsland" parent="." instance=ExtResource("1_island")]
+
+[node name="Player" parent="." instance=ExtResource("2_hero")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -230, 30.6, 354)

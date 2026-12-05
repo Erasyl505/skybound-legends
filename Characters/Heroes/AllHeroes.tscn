@@ -1,0 +1,111 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Kai.scn" id="1_Kai"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Mei.scn" id="2_Mei"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Ryujin.scn" id="3_Ryujin"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Hana.scn" id="4_Hana"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Ren.scn" id="5_Ren"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/models/Yuna.scn" id="6_Yuna"]
+[ext_resource type="Script" path="res://Characters/Heroes/scripts/all_heroes.gd" id="7_script"]
+
+[sub_resource type="ProceduralSkyMaterial" id="Sky_mat"]
+sky_top_color = Color(0.24, 0.42, 0.72, 1)
+sky_horizon_color = Color(0.78, 0.74, 0.7, 1)
+
+[sub_resource type="Sky" id="Sky_1"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env_1"]
+background_mode = 2
+sky = SubResource("Sky_1")
+ambient_light_source = 3
+ambient_light_energy = 0.9
+tonemap_mode = 3
+ssao_enabled = true
+
+[sub_resource type="PlaneMesh" id="Floor_mesh"]
+size = Vector2(16, 5)
+
+[sub_resource type="StandardMaterial3D" id="Floor_mat"]
+albedo_color = Color(0.42, 0.44, 0.46, 1)
+roughness = 0.9
+
+[node name="AllHeroes" type="Node3D"]
+script = ExtResource("7_script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_1")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.819, -0.287, 0.497, 0, 0.866, 0.5, -0.574, -0.41, 0.709, 0, 5, 0)
+light_energy = 1.4
+shadow_enabled = true
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("Floor_mesh")
+surface_material_override/0 = SubResource("Floor_mat")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.985, 0.174, 0, -0.174, 0.985, 0, 1.7, 7.6)
+current = true
+fov = 50.0
+
+[node name="Kai" parent="." instance=ExtResource("1_Kai")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 0)
+
+[node name="Label_Kai" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 2.15, 0)
+billboard = 1
+text = "Кай — Мечник"
+font_size = 26
+outline_size = 10
+
+[node name="Mei" parent="." instance=ExtResource("2_Mei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, 0)
+
+[node name="Label_Mei" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.15, 0)
+billboard = 1
+text = "Мэй — Мечник"
+font_size = 26
+outline_size = 10
+
+[node name="Ryujin" parent="." instance=ExtResource("3_Ryujin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, 0)
+
+[node name="Label_Ryujin" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 2.15, 0)
+billboard = 1
+text = "Рюдзин — Паладин"
+font_size = 26
+outline_size = 10
+
+[node name="Hana" parent="." instance=ExtResource("4_Hana")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, 0)
+
+[node name="Label_Hana" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 2.15, 0)
+billboard = 1
+text = "Хана — Паладин"
+font_size = 26
+outline_size = 10
+
+[node name="Ren" parent="." instance=ExtResource("5_Ren")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0, 0)
+
+[node name="Label_Ren" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 2.15, 0)
+billboard = 1
+text = "Рэн — Лучник"
+font_size = 26
+outline_size = 10
+
+[node name="Yuna" parent="." instance=ExtResource("6_Yuna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 0)
+
+[node name="Label_Yuna" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 2.15, 0)
+billboard = 1
+text = "Юна — Лучник"
+font_size = 26
+outline_size = 10

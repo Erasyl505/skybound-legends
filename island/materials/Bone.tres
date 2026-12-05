@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Bone"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.7, 0.65, 0.53, 1)
+roughness = 0.7

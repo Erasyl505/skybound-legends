@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "magic_blue"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.45, 0.72, 1, 1)
+roughness = 0.3
+emission_enabled = true
+emission = Color(0.3, 0.6, 1, 1)
+emission_energy_multiplier = 3.2

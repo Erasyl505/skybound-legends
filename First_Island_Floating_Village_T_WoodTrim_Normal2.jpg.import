@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cqxxxakihx6kx"
+path.s3tc="res://.godot/imported/First_Island_Floating_Village_T_WoodTrim_Normal2.jpg-70d89e9522533b6d68b374e452e0051c.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "f3201d4535c777643821f40f923ad816"
+}
+
+[deps]
+
+source_file="res://First_Island_Floating_Village_T_WoodTrim_Normal2.jpg"
+dest_files=["res://.godot/imported/First_Island_Floating_Village_T_WoodTrim_Normal2.jpg-70d89e9522533b6d68b374e452e0051c.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://First_Island_Floating_Village_T_WoodTrim_Normal2.jpg"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

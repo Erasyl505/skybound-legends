@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Buildings/VillageHouses/village_preview.gd" id="1_og0e8"]
+[ext_resource type="PackedScene" path="res://Buildings/VillageHouses/VillageHouse_Cottage.tscn" id="2_0ovdj"]
+[ext_resource type="Script" path="res://Buildings/VillageHouses/village_house.gd" id="3_jkj80"]
+[ext_resource type="PackedScene" path="res://Buildings/VillageHouses/VillageHouse_TwoStory.tscn" id="4_61jgn"]
+[ext_resource type="PackedScene" path="res://Buildings/VillageHouses/VillageHouse_Fisher.tscn" id="5_4ku6g"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_07sdk"]
+sky_top_color = Color(0.23921569, 0.42745098, 0.6039216, 1)
+sky_horizon_color = Color(0.9137255, 0.78039217, 0.6117647, 1)
+ground_bottom_color = Color(0.2901961, 0.3529412, 0.22745098, 1)
+ground_horizon_color = Color(0.7882353, 0.7019608, 0.56078434, 1)
+
+[sub_resource type="Sky" id="Sky_oute8"]
+sky_material = SubResource("ProceduralSkyMaterial_07sdk")
+
+[sub_resource type="Environment" id="Environment_f521k"]
+background_mode = 2
+sky = SubResource("Sky_oute8")
+ambient_light_source = 3
+ambient_light_energy = 0.8
+tonemap_mode = 2
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k14ju"]
+albedo_color = Color(0.49019608, 0.6039216, 0.33333334, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fnm77"]
+material = SubResource("StandardMaterial3D_k14ju")
+size = Vector2(60, 40)
+
+[node name="VillagePreview" type="Node3D" unique_id=462855353]
+script = ExtResource("1_og0e8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=178197943]
+environment = SubResource("Environment_f521k")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=434343712]
+transform = Transform3D(0.8660254, -0.30783075, 0.3940054, 0, 0.7880108, 0.6156615, -0.5, -0.5331785, 0.68243736, 0, 0, 0)
+light_color = Color(1, 0.9019608, 0.76862746, 1)
+light_energy = 1.4
+shadow_enabled = true
+directional_shadow_max_distance = 80.0
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=1848241529]
+mesh = SubResource("PlaneMesh_fnm77")
+
+[node name="VillageHouse_Cottage" type="Node3D" parent="." unique_id=1048520648 instance=ExtResource("2_0ovdj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 0)
+script = ExtResource("3_jkj80")
+
+[node name="VillageHouse_TwoStory" type="Node3D" parent="." unique_id=1416853322 instance=ExtResource("4_61jgn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+script = ExtResource("3_jkj80")
+
+[node name="VillageHouse_Fisher" type="Node3D" parent="." unique_id=1457412678 instance=ExtResource("5_4ku6g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 0, 0.5)
+script = ExtResource("3_jkj80")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1537990223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 9, 22)
+current = true
+fov = 50.0
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1811817060]
+
+[node name="Hint" type="Label" parent="UI" unique_id=407688539]
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 16.0
+offset_bottom = 12.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+text = "ЛКМ + мышь — облёт   •   Колесо — приблизить   •   1 / 2 / 3 — дом   •   0 — все   •   R — автоповорот   •   N — вечер"

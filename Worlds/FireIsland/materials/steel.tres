@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Worlds/FireIsland/textures/metal.res" id="1_e1gor"]
+
+[resource]
+resource_name = "steel"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.78, 0.8, 0.84, 1)
+albedo_texture = ExtResource("1_e1gor")
+metallic = 0.95
+roughness = 0.28

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Worlds/FireIsland/FireIsland.scn" id="1_island"]
+[ext_resource type="PackedScene" path="res://Characters/Heroes/HeroPlayer.tscn" id="2_player"]
+[ext_resource type="Script" path="res://Characters/Heroes/scripts/training_dummy.gd" id="3_dummy"]
+[ext_resource type="Script" path="res://Characters/Heroes/scripts/sparring_dummy.gd" id="4_sparring"]
+
+[node name="PlayFireIsland" type="Node3D"]
+
+[node name="FireIsland" parent="." instance=ExtResource("1_island")]
+
+[node name="HeroPlayer" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 24.3, 20)
+
+[node name="TrainingDummy1" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 24.3, 13)
+script = ExtResource("3_dummy")
+
+[node name="TrainingDummy2" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 24.3, 12)
+script = ExtResource("3_dummy")
+
+[node name="TrainingDummy3" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 24.3, 13)
+script = ExtResource("3_dummy")
+
+[node name="SparringDummy" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 24.3, 15.5)
+script = ExtResource("4_sparring")

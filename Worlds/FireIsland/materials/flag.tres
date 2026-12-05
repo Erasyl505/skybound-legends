@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Worlds/FireIsland/textures/cloth.res" id="1_owgoa"]
+
+[resource]
+resource_name = "flag"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.95, 0.93, 0.88, 1)
+albedo_texture = ExtResource("1_owgoa")
+roughness = 0.9

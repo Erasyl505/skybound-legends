@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Worlds/FireIsland/textures/grain.res" id="1_o3j48"]
+[ext_resource type="Texture2D" path="res://Worlds/FireIsland/textures/grain_n.res" id="2_qvu27"]
+
+[resource]
+resource_name = "shingle"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.66, 0.58, 0.55, 1)
+albedo_texture = ExtResource("1_o3j48")
+roughness = 0.9
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_qvu27")

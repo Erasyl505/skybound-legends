@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/nature/Textures/Bark_DeadTree.png" id="1_rd2mk"]
+[ext_resource type="Texture2D" path="res://assets/nature/Textures/Bark_DeadTree_Normal.png" id="2_ihtia"]
+
+[resource]
+resource_name = "Wood_Palisade"
+albedo_color = Color(0.85, 0.8, 0.75, 1)
+albedo_texture = ExtResource("1_rd2mk")
+roughness = 0.95
+normal_enabled = true
+normal_texture = ExtResource("2_ihtia")

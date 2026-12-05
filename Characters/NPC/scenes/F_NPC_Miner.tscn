@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Characters/NPC/models/fire/F_NPC_Miner.glb" id="1_o74i1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4cmac"]
+radius = 0.3
+height = 1.76
+
+[node name="F_NPC_Miner" type="CharacterBody3D" unique_id=1044692385]
+collision_layer = 256
+metadata/character_id = "F_NPC_Miner"
+metadata/island = "fire"
+metadata/quest_giver = false
+
+[node name="Capsule" type="CollisionShape3D" parent="." unique_id=727569980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0)
+shape = SubResource("CapsuleShape3D_4cmac")
+
+[node name="Model" type="Node3D" parent="." unique_id=667503957 instance=ExtResource("1_o74i1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
